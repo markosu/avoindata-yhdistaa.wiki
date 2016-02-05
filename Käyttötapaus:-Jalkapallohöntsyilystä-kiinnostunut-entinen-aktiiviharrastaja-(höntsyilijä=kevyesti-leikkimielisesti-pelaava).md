@@ -1,0 +1,3 @@
+Perheellinen pienten lasten isä lopetti aktiiviharrastuksen jalkapalloseurassa ensimmäisen lapsen synnyttyä, koska hän ei halunnut enää sitoutua säännölliseen harrastukseen.
+
+Isä haluaisi löytää jalkapallohöntsäilijöitä, jotta pääsisi ottamaan hien pintaan kevyesti pelaillen. Hän määrittää palveluun profiiliin, että haluaa ilmoitukset jalkapallohöntsistä 5km säteellä kodistaan. Välillä isä myös vilkuilee karttanäkymästä näkyisikö myös vähän kauempana höntsiä.
