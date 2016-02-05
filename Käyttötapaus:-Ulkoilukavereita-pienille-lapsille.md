@@ -1,0 +1,3 @@
+Perheen isä lähtee pihalle lasten (5v,3v) kanssa ja toivoo löytävänsä lapsille ulkoilukavereita, jotta lapset viihtyisivät ulkona sateisesta säästä huolimatta.
+Isä tarkastaa palvelusta onko lähistöllä muita ulkoilemassa. Sillä hetkellä palvelussa ei näy muita ilmoituksia.
+Isä päättää syöttää palveluun ilmoituksen. Hän syöttää paikan ja arvioin kuinka kauan he ulkoilevat oletetussa paikassa. Viereisestä taloyhtiöstä perheen tuttu huomaa ilmoituksen ja laittaa palvelun kautta tiedon, että hekin tulevat.
