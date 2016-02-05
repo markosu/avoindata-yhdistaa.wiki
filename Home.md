@@ -7,7 +7,7 @@
 
 Nettipalvelu, jossa törmäytetään samasta asiasta kiinnostuneet (höntsä, pelikaveri, leikkikaveri)
 
-Wikiin kootaan määrittelyjä, miten kyseinen nettipalvelu kannattaisi toteuttaa.
+Wikiin kootaan määrittelyjä, miten kyseisen nettipalvelun voisi toteuttaa.
 
 ## Versio 1.0 kuvaus
 Nettipalvelu johon voi ilmoittaa tapahtumia mm. pelailua puistossa, shakin peluuta kirjastossa, ulkoilua lasten kanssa leikkipuistossa.
