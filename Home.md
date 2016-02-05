@@ -20,3 +20,6 @@ Samat kuin versio 1.0:ssä
 
 * Yksityiset (private) ja julkiset (public) ilmoitukset
 * Käyttäjä voi määrittää luottamusverkoston, joka mahdollistaa ilmoituksien yhteydessä keskustelut.
+
+# Käyttötapaukset erillisillä sivuilla, näkyvät sivupalkissa
+Esim. [Käyttötapaus: Shakin peluusta kiinnostunut yksinäinen Veijo lokakuussa 2015](https://github.com/markosu/tormaytys-palvelu/wiki/K%C3%A4ytt%C3%B6tapaus:-Shakin-peluusta-kiinnostunut-yksin%C3%A4inen-Veijo-lokakuussa-2015)
