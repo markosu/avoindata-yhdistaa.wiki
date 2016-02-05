@@ -23,3 +23,9 @@ Samat kuin versio 1.0:ssä
 
 # Käyttötapaukset erillisillä sivuilla, näkyvät sivupalkissa
 Esim. [Käyttötapaus: Shakin peluusta kiinnostunut yksinäinen Veijo lokakuussa 2015](https://github.com/markosu/tormaytys-palvelu/wiki/K%C3%A4ytt%C3%B6tapaus:-Shakin-peluusta-kiinnostunut-yksin%C3%A4inen-Veijo-lokakuussa-2015)
+
+## Palvelu hyödyntää avointa dataa
+
+* Karttapohja [OpenStreetMap](http://www.openstreetmap.org/) 
+* [LIPAS on suomalaisten liikuntapaikkojen tietopankki](https://www.jyu.fi/sport/laitokset/liikunta/liikuntapaikat )
+* Esteettömyystiedot esim. [Helsingin palvelukartan rajapinnoista](http://palvelukartta.hel.fi/)
