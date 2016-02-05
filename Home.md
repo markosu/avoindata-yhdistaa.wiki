@@ -8,3 +8,15 @@
 Nettipalvelu, jossa törmäytetään samasta asiasta kiinnostuneet (höntsä, pelikaveri, leikkikaveri)
 
 Wikiin kootaan määrittelyjä, miten kyseinen nettipalvelu kannattaisi toteuttaa.
+
+## Versio 1.0 kuvaus
+Nettipalvelu johon voi ilmoittaa tapahtumia mm. pelailua puistossa, shakin peluuta kirjastossa, ulkoilua lasten kanssa leikkipuistossa.
+
+* Käyttäjät näkee tapahtumat kartalla. Elektronisen urheilun harrastajat erilliseltä näkymältä.
+* Käyttäjä voi määrittää ilmoitukset, minkä tyyppisistä tapahtumista saa esim. sähköpostiviestin.
+
+## Versio 2.0 kuvaus
+Samat kuin versio 1.0:ssä
+
+* Yksityiset (private) ja julkiset (public) ilmoitukset
+* Käyttäjä voi määrittää luottamusverkoston, joka mahdollistaa ilmoituksien yhteydessä keskustelut.
