@@ -1,7 +1,4 @@
-<p><a href="https://commons.wikimedia.org/wiki/File:Children_soccer_competition_at_Marina_Green,_San_Francisco_6.jpg#/media/File:Children_soccer_competition_at_Marina_Green,_San_Francisco_6.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Children_soccer_competition_at_Marina_Green%2C_San_Francisco_6.jpg" alt="Children soccer competition at Marina Green, San Francisco 6.jpg" height="900" width="597"></a><br>By <a href="//commons.wikimedia.org/wiki/User:Guillom" title="User:Guillom">Guillaume Paumier</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=11884962">https://commons.wikimedia.org/w/index.php?curid=11884962</a></p>
-
-
-<a href="Child sitting on a soccer ball at a chidren soccer competition at Marina Green, San Francisco, California"><img src="https://commons.wikimedia.org/wiki/File:Children_soccer_competition_at_Marina_Green,_San_Francisco_6.jpg#/media/File:Children_soccer_competition_at_Marina_Green,_San_Francisco_6.jpg" height="500" ></a>
+![Poika istuu yksin jalkapallokentän laidalla](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Children_soccer_competition_at_Marina_Green%2C_San_Francisco_6.jpg/398px-Children_soccer_competition_at_Marina_Green%2C_San_Francisco_6.jpg)
 
 [ Guillaume Paumier, CC-BY](https://guillaumepaumier.com/)
 
