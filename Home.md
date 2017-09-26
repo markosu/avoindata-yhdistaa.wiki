@@ -2,9 +2,9 @@
 
 [ Guillaume Paumier, CC-BY](https://guillaumepaumier.com/)
 
-# Tervetuloa Törmäytys nettipalvelun suunnitteluwikiin.
+# Tervetuloa Avoindata yhdistää -nettipalvelun suunnitteluwikiin.
 
-Nettipalvelu, jossa törmäytetään samasta asiasta kiinnostuneet (höntsä, pelikaveri, leikkikaveri)
+Nettipalvelun ideana on tarjota samasta asiasta kiinnostuneille henkilöille tapahtumatiedot (höntsä, pelikaveri, leikkikaveri) avoimena datana/tietona. 
 
 Wikiin kootaan määrittelyjä, miten kyseisen nettipalvelun voisi toteuttaa.
 
