@@ -28,3 +28,4 @@ Esim. [Käyttötapaus: Shakin peluusta kiinnostunut yksinäinen Veijo lokakuussa
 * Karttapohja [OpenStreetMap](http://www.openstreetmap.org/) 
 * [LIPAS on suomalaisten liikuntapaikkojen tietopankki](https://www.jyu.fi/sport/laitokset/liikunta/liikuntapaikat )
 * Esteettömyystiedot esim. [Helsingin palvelukartan rajapinnoista](http://palvelukartta.hel.fi/)
+* Kategorioiden sanat suomeksi, ruotsiksi ja englanniksi. [YSO - Yleinen suomalainen ontologia](http://finto.fi/yso/fi/)
